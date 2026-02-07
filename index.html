@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stop avoiding healthcare due to cost uncertainty. CareLens provides clear, honest information about where to go and what to expect—without the guesswork.">
+  <meta property="og:title" content="CareLens - The Future of Healthcare Transparency">
+  <meta property="og:description" content="44% of Americans avoid care because they don't know what it will cost. We're changing that.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>CareLens - Healthcare Transparency & Cost Clarity</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://forms.gle">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main id="main-content">
+    <!-- Section 1: Hero -->
+    <section class="hero" aria-label="Welcome to CareLens">
+      <div class="hero__bg-gradient"></div>
+      <div class="hero__pattern" aria-hidden="true"></div>
+      <div class="hero__content">
+        <h1 class="hero__headline">Welcome to the future of transparency in healthcare</h1>
+        <p class="hero__subline">Clear information. Fewer surprises. Better decisions.</p>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span class="hero__scroll-text">Scroll to explore</span>
+        <svg class="hero__scroll-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 2 & 3: Transition + Statistics -->
+    <section class="stats-section" aria-labelledby="stats-headline">
+      <div class="stats-section__inner">
+        <h2 id="stats-headline" class="stats-section__headline">The Hidden Crisis in American Healthcare</h2>
+        <div class="stats-grid">
+          <article class="stat-card" data-stat="1">
+            <span class="stat-card__number" aria-hidden="true">44%</span>
+            <p class="stat-card__label">of insured adults avoid care because they're unsure of costs</p>
+            <cite class="stat-card__source">HealthSparq, 2022</cite>
+          </article>
+          <article class="stat-card" data-stat="2">
+            <span class="stat-card__number" aria-hidden="true">47%</span>
+            <p class="stat-card__label">of uninsured adults didn't see a doctor in the past year</p>
+            <cite class="stat-card__source">KFF, 2023</cite>
+          </article>
+          <article class="stat-card" data-stat="3">
+            <span class="stat-card__number" aria-hidden="true">51%</span>
+            <p class="stat-card__label">with high-deductible plans skip care due to unknown costs</p>
+            <cite class="stat-card__source">HealthSparq, 2022</cite>
+          </article>
+          <article class="stat-card" data-stat="4">
+            <span class="stat-card__number" aria-hidden="true">28%</span>
+            <p class="stat-card__label">of all adults delayed care due to cost in 2023</p>
+            <cite class="stat-card__source">Peterson-KFF, 2023</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: CTA -->
+    <section class="cta-section" aria-labelledby="cta-headline">
+      <div class="cta-section__inner">
+        <h2 id="cta-headline" class="cta-section__headline">Be part of the change</h2>
+        <div class="cta-buttons">
+          <a href="https://forms.gle/RfQG5B8TSyuzxz4q6" class="btn btn--primary" target="_blank" rel="noopener noreferrer" aria-label="Join the CareLens waitlist">
+            Join Waitlist
+            <svg class="btn__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <button type="button" class="btn btn--secondary" aria-label="Learn more about CareLens product" aria-haspopup="dialog" aria-expanded="false" id="about-modal-trigger">
+            About This Product
+            <svg class="btn__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 16v-4M12 8h.01"/>
+            </svg>
+          </button>
+          <a href="mailto:danniellamboo77@gmail.com" class="btn btn--ghost" aria-label="Contact CareLens team via email">
+            Contact Us
+            <svg class="btn__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <path d="M22 6l-10 7L2 6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer__disclaimer">
+      CareLens does not provide medical advice, diagnosis, or treatment recommendations. Always consult with qualified healthcare professionals for medical decisions. By using this service, you agree to our Terms of Service and Privacy Policy.
+    </p>
+  </footer>
+
+  <!-- Modal: About This Product -->
+  <div class="modal" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__overlay" id="modal-overlay"></div>
+    <div class="modal__container">
+      <button type="button" class="modal__close" aria-label="Close modal" id="modal-close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <h2 id="modal-title" class="modal__title">How CareLens Works</h2>
+      <div class="modal__content">
+        <p>CareLens is a Healthcare Decision Companion designed to reduce care-avoidance driven by cost fear, confusion, and distrust—without providing medical advice.</p>
+        
+        <h3 class="modal__subtitle">Our Approach</h3>
+        <p>Unlike symptom checkers or diagnosis tools, we focus strictly on logistical and financial clarity:</p>
+        <ul>
+          <li>Where people commonly go for similar situations</li>
+          <li>What typically happens during a visit</li>
+          <li>What costs might realistically look like based on your location and insurance</li>
+        </ul>
+        
+        <h3 class="modal__subtitle">Privacy-First Architecture</h3>
+        <p>Sensitive health reasoning happens locally on your device. Only anonymized pricing queries reach our cloud servers. We never store or sell your personal health data.</p>
+        
+        <h3 class="modal__subtitle">Multi-Agent Consensus System</h3>
+        <p>We use three independent AI agents—Logistics, Insurance/Cost, and Clinical Guardrails—that must reach consensus before providing any information. If confidence is low or agents disagree, we tell you directly rather than guessing.</p>
+        
+        <h3 class="modal__subtitle">The Output</h3>
+        <p>You receive a structured Patient Brief showing logistics and estimated costs—something you can show to providers to align expectations before your visit.</p>
+        
+        <h3 class="modal__subtitle">Why This Matters</h3>
+        <p>Healthcare uncertainty can't be eliminated, but it can be structured and bounded. We're building the arbitration layer between patients and the healthcare system—safe, defensible, and designed for a 2026 regulatory environment.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/animations.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
